@@ -1,0 +1,8 @@
+# El .gitignore original de reto-final excluía partida/ e informe-*.md.
+# Aquí se publica la entrega completa; solo se excluyen secretos y ruido local.
+
+.env
+partida/.env
+partida/respaldos/
+partida/respaldos;R/
+*.log

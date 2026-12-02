@@ -1,0 +1,11 @@
+DOMINIO=Centro\ de\ spa\ -\>\ Servicios\ de\ masajes\ y\ estética\,\ terapeutas\,\ reservas\,\ membresías
+SLUG=centro-de-spa-servic
+BD=centro_de_spa_servic
+USUARIO=centro_de_spa_servic_app
+CLAVE=
+PUERTO=8896
+PUERTO_REG=9896
+ROL_RESPALDO=respaldo_centro_de_spa_servic
+LOG_SIZE=10m
+LOG_FILES=3
+INICIO=1796233735

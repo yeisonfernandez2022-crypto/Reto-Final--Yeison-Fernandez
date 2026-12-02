@@ -1,0 +1,14 @@
+REQUISITO          ESPERADO               ENCONTRADO             ESTADO
+------------------------------------------------------------------------
+Procesadores       >= 1                   28                     CUMPLE
+RAM (MB)           >= 1024                32437                  CUMPLE
+Disco libre (GB)   >= 10 en /             723                    CUMPLE
+Arquitectura       x86_64 aarch64         x86_64                 CUMPLE
+/c/Users/sena/Desktop/bc-implantacion-main/bootcamp/week-01-plataforma_tecnologica_y_hardware/2-practicas/02-script-verificacion-requisitos/verificar-requisitos.sh: line 50: /etc/os-release: No such file or directory
+/c/Users/sena/Desktop/bc-implantacion-main/bootcamp/week-01-plataforma_tecnologica_y_hardware/2-practicas/02-script-verificacion-requisitos/verificar-requisitos.sh: line 51: /etc/os-release: No such file or directory
+Sistema operativo  ubuntu >= 22.04                               NO CUMPLE
+Docker             >= 24.0                29.5.2                 CUMPLE
+Puerto 80          libre                  libre                  CUMPLE
+Puerto 443         libre                  libre                  CUMPLE
+
+RESULTADO: 1 requisito(s) no se cumplen.
