@@ -1,0 +1,10 @@
+Prueba de humo — app adaptada al centro de spa
+================================================
+OK    health responde 200
+OK    frontend responde 200
+OK    listado de reservas responde
+OK    crear reserva devuelve 201
+OK    reserva de prueba eliminada
+INFO  versión desplegada: 1.0.0
+
+RESULTADO: todas las pruebas pasaron.

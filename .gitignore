@@ -5,4 +5,8 @@
 partida/.env
 partida/respaldos/
 partida/respaldos;R/
+referencia/.env
+referencia/**/node_modules/
+referencia/**/__pycache__/
+referencia/web/dist/
 *.log

@@ -29,6 +29,26 @@ Este repositorio contiene el contenido completo de `bootcamp/reto-final` una vez
   - `.reto/` y `marcador/`: estado saneado de las misiones.
 - `partida/.env.example`: variables necesarias con valores de ejemplo.
 
+## App adaptada al dominio
+
+La app de referencia vive ahora en `referencia/` y está adaptada al centro de spa:
+
+- El frontend muestra la agenda de **reservas**, con cliente, servicio, terapeuta, fecha, hora y estado.
+- La API expone `GET/POST /api/reservas`.
+- Se mantiene `GET/POST /api/libros` por compatibilidad con las pruebas históricas del bootcamp.
+- La migración `referencia/api/migrations/002_reservas.sql` crea la tabla del dominio; en `partida/` también está la migración del reto.
+
+Para reconstruir la app desde la raíz del repositorio:
+
+```bash
+docker build -t reto-base:1 referencia
+cd partida
+docker compose build app
+docker compose up -d app
+```
+
+La app queda en `http://centro-de-spa-servic.localhost:8896`.
+
 ## Cómo validar
 
 Desde la raíz del repositorio:
@@ -47,6 +67,6 @@ La carpeta `partida/` se publica **saneada**: no se incluyen `.env`, el reposito
 
 El `.gitignore` raíz se adaptó para no ocultar el informe ni la partida; el `.gitignore` original de `reto-final` excluía precisamente esos dos elementos.
 
-La interfaz que aparece al desplegar es la **app de referencia del bootcamp** (un catálogo de libros); el dominio del spa se implementó en la base de datos con la tabla `reservas`, tal como pide la misión 2. No es un error del reto.
+La interfaz que aparece al desplegar ya está adaptada al dominio del centro de spa: muestra la agenda de reservas y permite crear nuevas reservas. La tabla `libros` y sus endpoints se conservan solo para no romper las pruebas de humo históricas del bootcamp.
 
 El informe no debe editarse después de la entrega: cualquier cambio invalida el sello.
